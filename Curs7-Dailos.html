@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Layouts Combined</title>
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1a1c1a;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            background: #4a5d4a;
+            margin: 0;
+            padding: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* SECTION 1: CENTERED FLEX CONTAINER */
+        .flex-center-container {
+            display: flex;
+            justify-content: center; /* Horizontal alignment */
+            align-items: center;     /* Vertical alignment */
+            height: 40vh;            /* Takes 40% of viewport height */
+            gap: 20px;
+            background-color: #242624;
+            border-bottom: 5px solid #e67e22;
+        }
+
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: #e67e22;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border: 2px solid #f2f2f2;
+        }
+
+        /* SECTION 2: SIDEBAR + CONTENT LAYOUT */
+        .main-layout {
+            display: flex;
+            height: 60vh; /* Takes remaining height */
+        }
+
+        .sidebar {
+            width: 200px;
+            background-color: #2d332d;
+            padding: 20px;
+            border-right: 2px solid #4a5d4a;
+        }
+
+        .content {
+            flex-grow: 1; /* Expands to fill available space */
+            padding: 30px;
+            background-color: #1a1c1a;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            border-bottom: 1px solid #4a5d4a;
+            color: #8da38d;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>1. Centered 3-Box Flex Container</h2>
+    <div class="flex-center-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    
+
+    <h2>2. Sidebar + Content Layout</h2>
+    <div class="main-layout">
+        <aside class="sidebar">
+            <strong>SURVIVAL MENU</strong>
+            <ul>
+                <li>Map</li>
+                <li>Inventory</li>
+                <li>Skills</li>
+    <h4><a href="Curs1-Dailos.html">Curs1</a></h4>
+    <h4><a href="Curs2-Dailos.html">Curs2</a></h4>
+    <h4><a href="Curs3-Dailos.html">Curs3</a></h4>
+    <h4><a href="Curs4-Dailos.html">Curs4</a></h4>
+    <h4><a href="Curs5-Dailos.html">Curs5</a></h4>
+    <h4><a href="Curs6-Dailos.html">Curs6</a></h4>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h1>Zone Intel</h1>
+            <p>This layout uses <code>display: flex</code> on the parent, allowing the sidebar to have a fixed width while the content area fills the rest of the screen using <code>flex-grow: 1</code>.</p>
+        </main>
+    </div>
+
+    
+
+</body>
+</html>
